@@ -1,0 +1,157 @@
+/* ============================================================
+   Estilos personalizados para Deli-K-tessen
+   Complementan el tema Bootswatch 'Minty' y agregan
+   detalles visuales únicos para la marca.
+   ============================================================ */
+
+/* ============================================================
+   1. Fuentes personalizadas
+   ============================================================ */
+/* Importa Google Fonts:
+   - Pacifico: Usada para títulos y branding.
+   - Poppins: Fuente principal para el texto. */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif; /* Fuente predeterminada del sitio */
+}
+
+header h1,
+.navbar-brand {
+  font-family: 'Pacifico', cursive; /* Fuente decorativa para el nombre de la marca */
+}
+
+/* ============================================================
+   2. Encabezado (Header)
+   ============================================================ */
+header {
+  /* Fondo con degradado en colores pastel de la paleta del sitio */
+  background: linear-gradient(90deg, #e8e8e8 0%, #a8d8b9 50%, #e0a8b8 100%);
+}
+
+header .social-icons a {
+  /* Color gris oscuro para contraste sobre el fondo pastel */
+  color: #444;
+  /* Suaviza el efecto de crecimiento al pasar el mouse */
+  transition: transform 0.2s ease-in-out;
+}
+
+/* ============================================================
+   3. Carrusel de Promociones
+   ============================================================ */
+
+/* Contenedor del texto superpuesto en el carrusel */
+.carousel-caption {
+  background-color: transparent;
+  bottom: 1.25rem;
+  left: 5%;
+  right: 5%;
+}
+
+/* Estilo para el título principal de la promoción */
+.carousel-caption h5 {
+  color: #4d78de; /* Azul destacado para resaltar el texto */
+  font-family: 'Pacifico', cursive; /* Fuente decorativa */
+  font-size: 2.8rem; /* Tamaño grande para impacto visual */
+  font-weight: 700; /* Texto en negrita */
+
+  /* Sombra para mejorar la legibilidad sobre la imagen */
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* Estilo para la descripción secundaria de la promoción */
+.carousel-caption p {
+  color: #fff; /* Texto en blanco para contraste */
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+  .carousel-caption h5 {
+    font-size: 1.8rem;
+  }
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+}
+
+/* Imágenes del carrusel */
+#promoCarousel .carousel-item img {
+  width: 100%;            /* Ocupa todo el ancho disponible */
+  height: 450px;           /* Altura uniforme para evitar "saltos" */
+  object-fit: cover;       /* Recorta la imagen sin deformarla */
+  object-position: center; /* Centrado visual del recorte */
+  border-radius: 10px;     /* Bordes redondeados opcionales */
+}
+
+/* Mantiene la altura del carrusel estable en todas las diapositivas */
+#promoCarousel .carousel-inner {
+  height: 450px;
+}
+
+/* ============================================================
+   4. Títulos de sección
+   ============================================================ */
+h2.text-center {
+  font-weight: 700;
+  color: var(--bs-primary); /* Usa el color primario definido por el tema */
+}
+
+/* ============================================================
+   5. Tarjetas de productos
+   ============================================================ */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efecto suave al interactuar */
+  border: 1px solid #eee; /* Borde sutil */
+}
+
+.card-img-top {
+  cursor: pointer; /* Indica que la imagen es interactiva */
+}
+
+.card .btn-primary i {
+  margin-right: 5px; /* Espaciado entre ícono y texto */
+}
+
+/* ============================================================
+   6. Formulario de sugerencias
+   ============================================================ */
+#formularioSugerencias {
+  background-color: #f8f9fa; /* Fondo claro para resaltar los campos */
+  border: 1px solid #dee2e6; /* Borde sutil */
+}
+
+/* ============================================================
+   7. Pie de página (Footer)
+   ============================================================ */
+footer {
+  background-color: var(--bs-primary); /* Fondo con el color principal */
+}
+
+/* ============================================================
+   8. Ajustes responsivos para la rejilla de productos
+   ============================================================ */
+
+/* Pantallas grandes (>= 992px): Rejilla con 6 columnas */
+@media (min-width: 992px) {
+  #productos-grid .card-title {
+    font-size: 0.9rem;  /* Texto más compacto */
+    min-height: 40px;   /* Altura mínima para alinear títulos */
+  }
+  #productos-grid .card-text {
+    font-size: 0.85rem; /* Tamaño reducido para precios */
+  }
+  #productos-grid .btn {
+    font-size: 0.8rem; /* Botones más pequeños */
+  }
+}
+
+/* Pantallas medianas (768px - 991.98px): Rejilla con 4 columnas */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  #productos-grid .card-title {
+    font-size: 1rem; /* Texto ligeramente más grande */
+    min-height: 48px; 
+  }
+}
